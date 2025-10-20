@@ -1,0 +1,5 @@
+{
+  "name": "AI Quiz Generator",
+  "description": "A modern AI-powered quiz generator. Paste any text, story, or article to automatically generate a 5-question multiple-choice quiz with a score report at the end.",
+  "requestFramePermissions": []
+}
